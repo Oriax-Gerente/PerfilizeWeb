@@ -2,7 +2,6 @@ from decimal import Decimal
 import json
 import pandas as pd
 import streamlit as st
-
 from engines.motor_regras import MotorRegrasMCMV
 from engines.motor_subsidio import MotorSubsidio
 from engines.motor_amortizacao import MotorAmortizacao
