@@ -2,11 +2,11 @@ from decimal import Decimal
 import json
 import pandas as pd
 import streamlit as st
-from engines.motor_regras import MotorRegrasMCMV
-from engines.motor_subsidio import MotorSubsidio
-from engines.motor_amortizacao import MotorAmortizacao
-from utils.sessao import obter_sessao, formatar_moeda_br, formatar_numero_br
-from utils.pdf_export import gerar_pdf_atendimento
+from motor_regras import MotorRegrasMCMV
+from motor_subsidio import MotorSubsidio
+from motor_amortizacao import MotorAmortizacao
+from sessao import obter_sessao, formatar_moeda_br, formatar_numero_br
+from pdf_export import gerar_pdf_atendimento
 
 st.set_page_config(
     page_title="PERFILIZE Desk — Atendimento & Simulação MCMV",
