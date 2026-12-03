@@ -19,7 +19,7 @@ st.markdown(
     """
     <style>
         .stApp {
-            background-color: #0E1117;
+            background-color: #F4F6F8;
             color: #FAFAFA;
         }
         .header-banner {
